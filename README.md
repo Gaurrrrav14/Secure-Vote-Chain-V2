@@ -75,3 +75,78 @@ Smart contract stores:
 ---
 
 ## 📂 Project Structure
+
+.
+├── README.md
+├── client
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── public
+│   │   ├── 1.png
+│   │   ├── 2.png
+│   │   ├── 3.png
+│   │   ├── 4.png
+│   │   ├── 5.png
+│   │   ├── 6.png
+│   │   ├── favicon.png
+│   │   └── index.html
+│   └── src
+│       ├── App.css
+│       ├── App.js
+│       ├── component
+│       │   ├── Admin
+│       │   │   ├── AddCandidate
+│       │   │   │   ├── AddCandidate.css
+│       │   │   │   └── AddCandidate.js
+│       │   │   ├── AdminLogs
+│       │   │   │   ├── AdminLogs.css
+│       │   │   │   └── AdminLogs.js
+│       │   │   ├── AdminManager
+│       │   │   │   ├── AdminManager.css
+│       │   │   │   └── AdminManager.js
+│       │   │   ├── StartEnd
+│       │   │   │   ├── StartEnd.css
+│       │   │   │   └── StartEnd.js
+│       │   │   └── Verification
+│       │   │       ├── Verification.css
+│       │   │       └── Verification.js
+│       │   ├── AdminOnly.js
+│       │   ├── Dashboard.css
+│       │   ├── Dashboard.js
+│       │   ├── ElectionStatus.js
+│       │   ├── Footer
+│       │   │   ├── Footer.css
+│       │   │   └── Footer.js
+│       │   ├── Home.css
+│       │   ├── Home.js
+│       │   ├── Navbar
+│       │   │   ├── Navbar.css
+│       │   │   ├── Navigation.js
+│       │   │   └── NavigationAdmin.js
+│       │   ├── NotInit.js
+│       │   ├── Registration
+│       │   │   ├── Registration.css
+│       │   │   └── Registration.js
+│       │   ├── Results
+│       │   │   ├── Results.css
+│       │   │   └── Results.js
+│       │   ├── StartEnd.js
+│       │   ├── UserHome.js
+│       │   ├── Voting
+│       │   │   ├── Voting.css
+│       │   │   └── Voting.js
+│       │   └── test.js
+│       ├── contracts
+│       │   ├── Election.json
+│       │   └── Migrations.json
+│       ├── getWeb3.js
+│       ├── index.js
+│       └── ipfsService.js
+├── contracts
+│   ├── Election.sol
+│   └── Migrations.sol
+├── migrations
+│   ├── 1_initial_migration.js
+│   └── 2_deploy_contracts.js
+├── package-lock.json
+└── truffle-config.js
