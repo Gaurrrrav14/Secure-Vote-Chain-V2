@@ -2,6 +2,8 @@
 *A Blockchain-Based Secure & Transparent Voting Application*
 
 ---
+## Video DEMO 
+https://youtu.be/P4NLqDwkmVI
 
 ## 🚀 Overview
 **VoteChain** is a decentralized voting system built on the **Ethereum blockchain** using **Solidity, Truffle, Ganache, React, Web3.js, and MetaMask**.  
